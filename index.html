@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">ARNOLD J. BALILI</div>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Project Details</a>
+            <a href="#skills">Skills</a>
+            <a href="#recommendations">Recommendations</a>
+        </nav>
+
+        <div class="home-icon">
+            <a href="#top">🏠</a>
+        </div>
+    </header>
+
+    <!-- ABOUT ME -->
+    <section id="about">
+        <img src="Me Myself and I.png" alt="Profile Image" class="profile-img">
+        <h2>Arnold J. Balili</h2>
+        <p>
+            I am a BSIT student with a passion for web development, digital art,
+            and learning new technologies. I enjoy building simple and functional
+            systems that solve real problems.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="skill">
+                <img src="HTML5_logo_and_wordmark.svg.png" alt="HTML">
+                <p>HTML</p>
+            </div>
+            <div class="skill">
+                <img src="CSS-Logo-2011.png" alt="CSS">
+                <p>CSS</p>
+            </div>
+            <div class="skill">
+                <img src="JavaScript-Symbol.png" alt="JavaScript">
+                <p>JavaScript</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Event Attendance System</h3>
+            <p>A system that records attendance using student ID scanning.</p>
+        </div>
+
+        <div class="project">
+            <h3>Laundry Management System</h3>
+            <p>A Windows Form app for managing laundry services and customers.</p>
+        </div>
+
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>A personal website showcasing skills, projects, and feedback.</p>
+        </div>
+    </section>
+
+    <!-- RECOMMENDATIONS -->
+    <section id="recommendations">
+        <h2>Recommendations</h2>
+
+        <ul id="recommendationList">
+            <li>Arnold is very hardworking and dedicated.</li>
+            <li>Great teamwork and communication skills.</li>
+            <li>Always eager to learn new technologies.</li>
+        </ul>
+
+        <textarea id="newRecommendation" placeholder="Write a recommendation..."></textarea>
+        <br>
+        <button onclick="addRecommendation()">Submit Recommendation</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
